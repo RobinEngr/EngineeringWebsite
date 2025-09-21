@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- Footer Add-in with SSI -->
+
+<html lang = "en">
+<head>
+	<meta charset="UTF-8">
+	<meta name = "viewport" content = " width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="styleindex.css">
+	<title>Footer-Addin </title>
+</head>
+<!--<body style="background-color: #EAF6F2;"> <!-- EFEFB5 -->
+<div class="footer-box">
+
+	<div class="footer-top">
+		<div class="boxset" style="flex: 2;"><p class="p-main" style="display: flex; align-items: center; justify-content: center; height: 100%;">
+	<img class="featured-image" src="/Site-Logo.svg" alt="Website-Logo"></p><!-- p1 tag also has style, move if changing-->
+		</div>
+
+		<div class="boxset" style="flex: 1;"><h1 class="h-main"></h1></div> <!--Empty Spacer-->
+		<div class="boxset" style="flex: .75;"><h1 class="h-main">Explore</h1><br>
+			<a href="https://garretteng.com/" style="text-decoration: none;"><p class="p-main" style="font-weight: bold;">Home</p></a><br>
+                        <a href="https://garretteng.com/projects" style="text-decoration: none;"><p class="p-main" style="font-weight: bold;">Projects</p></a><br>
+                        <a href="https://garretteng.com/about" style="text-decoration: none;"><p class="p-main" style="font-weight: bold;">About</p></a>
+		</div>
+
+		<div class="boxset" style="flex: .75;"><h1 class="h-main" style="margin-bottom: 5px">Social</h1> <!-- Crummy way to align-these, should fix the clamps -->
+			<a href="https://www.linkedin.com/in/robingarrettengr" style="text-decoration: none;"><img class="footer-icon" src="/Linkedin-Icon.png" alt="LinkedIn Icon"></a><br>
+			<a href="https://github.com/RobinEngr" style="text-decoration: none;"><img class="footer-icon" src="/GitHub-Icon.png" alt="GitHub Icon"></a><br>
+			<a href="https://garretteng.com/projects/remote-fireworks-lighter" style="text-decoration: none;"><img class="footer-icon" src="/Youtube-Icon.png" alt="YouTube Icon"></a>
+		</div>
+
+		<div class="boxset" style="flex: 1.25;"><h1 class="h-main">Contact</h1><br>
+		<p class="p-main">Garrett Robinson</p><br><p class="p-main">Pittsburgh, PA</p><br>	
+		<p class="p-main"><script>
+		  var part1 = "contact.garretteng";
+		  var part2 = "@";
+		  var part3 = "gmail.com";
+		  document.write('<a href="mailto:' + part1 + part2 + part3 + '" style="text-decoration: none; color: inherit; font-family: inherit; font-weight: bold;">' + part1 + part2 + part3 + '</a>');
+		</script></p>	
+		</div>
+	</div>
+
+	<div class="footer-bottom"><p class= "p-main" style="font-weight: lighter; font-size: clamp(1rem, 0.50vw + 0.4rem, 2rem)">&copy; 2025 Garrett Robinson</p></div>
+</div>
+
+</body>
+</html>
