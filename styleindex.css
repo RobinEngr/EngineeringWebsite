@@ -273,7 +273,7 @@ margin-top: .5rem;
 .page-head{
 font-family: Calibri;
 font-weight: bold;
-text-align: center;
+text-align: center; /*really not a fan of this being here, but it's used for so many pages
 /*margin-top: 0px;*/
 margin: 0px;
 padding: 0px;
@@ -352,6 +352,7 @@ margin: 0px;
 /*font-size: clamp(1rem, .75vw + 1.5rem, 2.25rem);*/
 font-size: clamp(.25rem, 1vw + 1rem, 2.5rem);
 }
+
 .fixed-about-box{
 border: 2px solid #BB3E03; /*for testing */
 
@@ -482,6 +483,7 @@ left: 50%;
 transform: translateX(-50%);
 z-index: 2;
 }
+
 .center-box-alt{
 background-color: #016273;
 background-image: radial-gradient(circle, #0A9396 0.5px, transparent 0.5px);
@@ -654,7 +656,7 @@ z-index: 2;
 
 /*background-color: #fff;*/
 display: flex;
-border: 2px #0;
+/*border: 2px #0;*/
 left: 50%;
 
 /*height: 400px;*/      
@@ -698,4 +700,61 @@ flex: 0.3;
 
 justify-content: center;
 align-items: center;
+}
+
+/* ---------------------------Files ------------------- */
+.file-main-box{
+/*background-color: #0A9396;*/
+/*border: 1px solid #0A9396;*/
+/*box-shadow: 0 4px 6px rgba(0,0,0,0.1);*/
+width: 100%;
+min-height: 400px;
+
+/*height: 100px;*/
+/*position: absolute; /*absolute*/
+
+display: flex;
+/*flex-direction: column;*/
+justify-content: flex-start;
+/*align-items: flex-center;*/
+}
+.file-boxset{
+flex: 1;
+display: flex;
+/*background-color: #fff;*/
+/*border: 1px solid #000;*/
+height: 100%; /*defaults*/
+/*width: 100px;*/
+ margin: 0.25rem;
+
+ /* align-items: stretch;
+  flex-wrap: wrap;*/
+}
+
+/*Take notes, this is how you correctly style. Even then, this all should've been done globally and this is how to style a different alternate page*/
+.files-page-styling{
+}
+
+.files-page-styling h1{
+font-family: Calibri;
+font-weight: bold;
+padding: 0;
+margin: 0px;
+font-size: clamp(.25rem, 1vw + 1rem, 2.5rem);
+}
+
+.files-page-styling p{
+font-family: Calibri;
+font-weight: lighter;
+padding: 0;
+font-size: clamp(1rem, 0.75vw + 0.5rem, 2.25rem);
+margin: 0px;
+}
+
+p.files-page-styling{ /*allows me to give p the class of file-page-styling instead of wrapping*/
+font-family: Calibri;
+font-weight: lighter;
+padding: 0;
+font-size: clamp(1rem, 0.75vw + 0.5rem, 2.25rem);
+margin: 0px;
 }
